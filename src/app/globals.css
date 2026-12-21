@@ -60,3 +60,16 @@
     padding-inline: 2rem;
   }
 }
+
+/* Toques en celular: sin demora de doble toque en controles */
+@layer base {
+  a,
+  button,
+  input,
+  select,
+  textarea,
+  label,
+  summary {
+    touch-action: manipulation;
+  }
+}

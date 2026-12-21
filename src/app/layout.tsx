@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Plus_Jakarta_Sans } from "next/font/google";
+import { DemoBadge } from "@/components/demo-badge";
 import { MotionProvider } from "@/components/motion-provider";
+import { IS_DEMO } from "@/lib/deploy";
 import { site } from "@/lib/site";
 import "./globals.css";
 
@@ -33,7 +35,8 @@ export const metadata: Metadata = {
     description:
       "Diseñamos tu sonrisa con tecnología 3D, sin dolor y con financiación. Reservá tu turno online.",
   },
-  robots: { index: true, follow: true },
+  robots: IS_DEMO ? { index: false, follow: true } : { index: true, follow: true },
+  twitter: { card: "summary_large_image" },
 };
 
 export const viewport: Viewport = {
@@ -48,6 +51,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-dvh">
         <MotionProvider>{children}</MotionProvider>
+        <DemoBadge />
       </body>
     </html>
   );

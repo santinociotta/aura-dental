@@ -1,7 +1,9 @@
+import { SITE_URL } from "@/lib/deploy";
+
 // Datos de la clínica (ficticia, para portfolio). Cambialos acá y se actualizan en todo el sitio.
 export const site = {
   name: "Aura Dental",
-  url: "https://aura-dental.example.com",
+  url: SITE_URL,
   address: {
     street: "Gurruchaga 1650",
     area: "Palermo Soho",

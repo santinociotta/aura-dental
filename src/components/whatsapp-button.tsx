@@ -21,7 +21,7 @@ export function WhatsAppButton() {
       <WhatsAppIcon className="size-7" />
       <span
         role="tooltip"
-        className="pointer-events-none absolute right-[calc(100%+0.75rem)] top-1/2 -translate-y-1/2 translate-x-1 rounded-full border border-line bg-surface px-4 py-2 text-sm font-medium whitespace-nowrap text-ink opacity-0 shadow-[0_10px_25px_-15px_rgba(26,31,28,0.5)] transition-all duration-200 group-hover:translate-x-0 group-hover:opacity-100 group-focus-visible:translate-x-0 group-focus-visible:opacity-100"
+        className="pointer-events-none absolute right-[calc(100%+0.75rem)] top-1/2 -translate-y-1/2 translate-x-1 rounded-full border border-line bg-surface px-4 py-2 text-sm font-medium whitespace-nowrap text-ink opacity-0 shadow-[0_10px_25px_-15px_rgba(26,31,28,0.5)] transition-[opacity,transform] duration-200 group-hover:translate-x-0 group-hover:opacity-100 group-focus-visible:translate-x-0 group-focus-visible:opacity-100"
       >
         ¿Consultas? Escribinos
       </span>
